@@ -1,4 +1,7 @@
 package org.endava.claimsmanager.repository;
 
-public interface InsuredPersonRepository {
+import org.endava.claimsmanager.entity.InsuredPerson;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface InsuredPersonRepository extends JpaRepository<InsuredPerson, Long>{
 }
